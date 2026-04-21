@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroCrop - Smart Crop Monitoring</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Video -->
+    <video autoplay mute loop class="video-background">
+        <source src="/static/farmvid.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo"><img src="/static/aerocrop_logo.png" alt="AeroCrop" class="logo-img"> AeroCrop</h1>
+            <ul class="nav-menu">
+                <li><a href="/home" class="active">Home</a></li>
+                {% if is_authenticated %}
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/history">History</a></li>
+                <li><a href="/map">Farm Map</a></li>
+                <li style="margin-left: auto; display: flex; gap: 15px; align-items: center;">
+                    <a href="/logout">Logout</a>
+                </li>
+                {% endif %}
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to, AeroCrop.</h2>
+            <p>Agriculture-Based Drone Crop Monitoring Through Machine Learning</p>
+            
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-drone"></i>
+                    <h3>Image Analysis</h3>
+                    <p>Upload drone images for instant crop health assessment</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>NDVI Analysis</h3>
+                    <p>Advanced vegetation index calculation for accurate health detection</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Weather Integration</h3>
+                    <p>Real-time weather data for environmental impact assessment</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Smart Recommendations</h3>
+                    <p>AI-generated farming advice based on crop condition</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-map"></i>
+                    <h3>Farm Mapping</h3>
+                    <p>GPS-based field mapping with health visualization</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Historical Tracking</h3>
+                    <p>Monitor crop health trends over time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="workflow">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <p>Capture drone image</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <p>Upload to platform</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <p>Extract GPS data</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <p>AI Analysis</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <p>Get Recommendations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Get Started Now</h2>
+            <p>Analyze your first crop image today</p>
+            <a href="/dashboard" class="btn btn-primary btn-large">
+                <i class="fas fa-play"></i> Go to Dashboard
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AeroCrop: Agriculture-Based Drone Crop Health Monitoring System through Machine Learning</p>
+        <p>Capstone Project </p>
+    </footer>
+</body>
+</html>
